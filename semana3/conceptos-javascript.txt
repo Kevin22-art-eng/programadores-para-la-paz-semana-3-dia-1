@@ -1,47 +1,46 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
+Nombre del estudiante: kevin quintero
+Fecha: 04/05/2026
 Nombre de la rama:
-
+kevin_quintero
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
-
+Respuesta:Es un lenguaje de programación que se usa principalmente en páginas web para darles interactividad, dinamismo y lógica. Permite que un sitio no sea solo estático, sino que responda a las acciones del
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta:Node.js nos da la posibilidad de ejecutar JavaScript fuera del navegador, directamente en la computadora. Así podemos crear programas, servidores y trabajar con archivos usando el mismo lenguaje.
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta:Ese comando le dice a Node.js que ejecute el archivo llamado algoritmo-verificacion.js. En otras palabras, corre el programa escrito en JavaScript que está dentro de ese archivo.
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta:Es un espacio en la memoria donde guardamos un dato que podemos usar y modificar más adelante. Es como una cajita con nombre donde colocamos información.
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta:Se usa para declarar variables cuyo valor no va a cambiar. Es decir, una vez que se asigna, no se puede modificar.
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta:Se usa para declarar variables que sí pueden cambiar de valor durante la ejecución del programa.
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta:Es una condición que se utiliza para tomar decisiones en el código. Si algo es verdadero, entonces se ejecuta un bloque de instrucciones.
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta:Es la alternativa al if. Si la condición no se cumple, entonces se ejecuta lo que está dentro del else.
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
+Respuesta:Porque en ambos casos hay que evaluar las consecuencias antes de actuar. En programación, una mala decisión puede romper el código; en internet, una decisión irresponsable puede afectar nuestra seguridad o reputación.
 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta:Así como el programa verifica condiciones para decidir qué hacer, nosotros debemos verificar la información en internet antes de compartirla o usarla. Es un ejercicio de lógica y responsabilidad.

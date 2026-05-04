@@ -1,8 +1,8 @@
 Reflexión sobre decisiones responsables – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:kevin
+Fecha:04/05/2026
+Nombre de la rama:kevin_quintero
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 - convivencia en internet
 
-Respuesta:
+Respuesta:Es importante tomar decisiones responsables antes de compartir información o participar en plataformas digitales porque cada acción que realizamos en internet tiene un impacto en la convivencia y en la confianza comunitaria. Si no verificamos la información, corremos el riesgo de difundir desinformación que puede afectar a otras personas o incluso a toda una comunidad. Usar un lenguaje claro también ayuda a que nuestras ideas sean comprendidas sin malinterpretaciones, fortaleciendo la participación ciudadana en espacios digitales. La responsabilidad digital implica pensar en las consecuencias de lo que publicamos, tal como lo haríamos en la vida real. Al actuar con cuidado y respeto, contribuimos a un entorno más seguro, transparente y constructivo en internet.
